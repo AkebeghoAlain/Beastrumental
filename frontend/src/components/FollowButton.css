@@ -1,0 +1,49 @@
+.follow-button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.follow-button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.follow-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.follow-button:active {
+  transform: translateY(0);
+}
+
+.follow-button.following {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.follow-button.loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.follow-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.follow-error {
+  color: #f5576c;
+  font-size: 0.875rem;
+  margin: 0;
+  text-align: center;
+}

@@ -1,0 +1,106 @@
+body{
+  padding: 20px;
+}
+/* Grey glow effects and custom styles */
+
+/* Grey glow for buttons and interactive elements */
+.grey-glow {
+  box-shadow: 0 0 10px oklch(0.55 0.02 0),
+              0 0 20px oklch(0.55 0.02 0 / 0.5),
+              0 0 30px oklch(0.55 0.02 0 / 0.3);
+}
+
+/* Neon red glow */
+.neon-red-glow {
+  box-shadow: 0 0 10px oklch(0.65 0.28 0),
+              0 0 20px oklch(0.65 0.28 0 / 0.5),
+              0 0 30px oklch(0.65 0.28 0 / 0.3);
+}
+
+/* Enhanced primary button styles with consistent glow */
+button[class*="bg-primary"],
+.btn-primary {
+  transition: all 0.2s ease-in-out;
+}
+
+button[class*="bg-primary"]:hover,
+.btn-primary:hover {
+  box-shadow: 0 0 15px oklch(0.55 0.02 0),
+              0 0 30px oklch(0.55 0.02 0 / 0.6),
+              0 0 45px oklch(0.55 0.02 0 / 0.4);
+  transform: translateY(-2px);
+}
+
+/* Enhanced secondary button styles */
+button[class*="bg-secondary"],
+.btn-secondary {
+  transition: all 0.2s ease-in-out;
+}
+
+button[class*="bg-secondary"]:hover,
+.btn-secondary:hover {
+  box-shadow: 0 0 15px oklch(0.65 0.28 0),
+              0 0 30px oklch(0.65 0.28 0 / 0.6),
+              0 0 45px oklch(0.65 0.28 0 / 0.4);
+  transform: translateY(-2px);
+}
+
+/* Card hover effects with subtle glow and lift */
+[class*="card"]:hover,
+[class*="Card"]:hover,
+.bg-card:hover {
+  box-shadow: 0 10px 25px -5px oklch(0.55 0.02 0 / 0.2),
+              0 8px 10px -6px oklch(0 0 0 / 0.3);
+  transform: translateY(-3px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Input focus with enhanced grey glow */
+input:focus,
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 3px oklch(0.55 0.02 0 / 0.5),
+              0 0 15px oklch(0.55 0.02 0 / 0.3);
+  outline: none;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: oklch(0.15 0 0);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(0.3 0.01 0);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.55 0.02 0);
+  box-shadow: 0 0 10px oklch(0.55 0.02 0 / 0.5);
+}
+
+/* Text selection with grey */
+::selection {
+  background: oklch(0.55 0.02 0 / 0.3);
+  color: #F2F3F4;
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition-property: background-color, border-color, color, fill, stroke, transform, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Focus ring enhancement */
+.focus-ring {
+  outline: 2px solid oklch(0.55 0.02 0);
+  outline-offset: 2px;
+}
